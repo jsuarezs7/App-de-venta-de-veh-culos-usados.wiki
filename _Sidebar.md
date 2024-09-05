@@ -1,3 +1,3 @@
 Modelo conceptual
 
-* [Enunciado del proyecto](Enunciado del proyecto)
+*[Enunciado del proyecto](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Enunciado-del-proyecto)
