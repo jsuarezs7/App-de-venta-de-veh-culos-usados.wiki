@@ -1,4 +1,4 @@
-**Enunciado del proyecto**
+# Enunciado del proyecto
 
 Carlos es un emprendedor entusiasta con pasión por el sector automotriz. Desde que abrió su negocio de venta de vehículos usados en una pequeña ciudad, ha dedicado mucho esfuerzo a ofrecer una selección de coches de calidad, cuidadosamente revisados y a precios competitivos. Su negocio ha crecido significativamente en los últimos años, atrayendo tanto a compradores locales como a personas de ciudades cercanas. Sin embargo, a medida que su empresa se expande, Carlos se enfrenta a desafíos más complejos en la gestión eficiente de su inventario y su estrategia de ventas.
 
