@@ -1,4 +1,4 @@
-### **Proyecto de Ingeniería de Software**
+### **Proyecto de Ingeniería de Software / App de venta de vehículos usados**
 
 <!DOCTYPE html>
 <html lang="es">
@@ -9,24 +9,24 @@
 <body>
     <table border="1">
         <tr>
-            <th></th>
-            <th>Columna 2</th>
-            <th>Columna 3</th>
+            <th>Nombre</th>
+            <th>Contacto</th>
+            <th>Rol</th>
         </tr>
         <tr>
-            <td>Fila 1, Col 1</td>
-            <td>Fila 1, Col 2</td>
-            <td>Fila 1, Col 3</td>
+            <td>Juan Nicolas Suarez Suarez</td>
+            <td>jsuarezs7@ucentral.edu.co</td>
+            <td>Desarrollador</td>
         </tr>
         <tr>
-            <td>Fila 2, Col 1</td>
-            <td>Fila 2, Col 2</td>
-            <td>Fila 2, Col 3</td>
+            <td>Juan David Linares Cañon</td>
+            <td>jlinaresc3@ucentral.edu.co</td>
+            <td>Desarrollador</td>
         </tr>
         <tr>
-            <td>Fila 3, Col 1</td>
-            <td>Fila 3, Col 2</td>
-            <td>Fila 3, Col 3</td>
+            <td>Vinni</td>
+            <td>vinni9@gmail.com</td>
+            <td>Asesor</td>
         </tr>
     </table>
 </body>
