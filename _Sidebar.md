@@ -10,3 +10,5 @@
 
 * [Requerimientos](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Requerimientos)
 
+* [Casos de uso](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Casos-de-uso)
+
