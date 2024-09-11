@@ -5,21 +5,24 @@
 * La plataforma debe permitir que se puedan cargar, modificar y eliminar información de los vehículos disponibles para la venta.
 * Los usuarios deben poder actualizar en cualquier momento la información de los vehículos, incluyendo fotos, descripción, precio, año, marca, modelo y kilometraje.
 
-## **2. Sistema de Búsqueda Avanzada**
+## **2. Autenticación en la plataforma**
+* Los usuarios (administradores, vendedores, usuarios normales) se registran proporcionando su correo y una contraseña definida por el usuario.
+
+## **3. Sistema de Búsqueda Avanzada**
 
 * Los compradores deben poder buscar vehículos utilizando filtros avanzados como marca, modelo, año, precio, kilometraje y otros criterios.
 
-## **3. Programación de Citas**
+## **4. Programación de Citas**
 
 * La plataforma debe incluir una herramienta para que los compradores potenciales puedan programar citas en línea con los concesionarios para ver los vehículos en persona o realizar una prueba de manejo.
 * Los concesionarios deben poder gestionar y confirmar las citas desde la plataforma.
 
-## **4. Reseñas y Opiniones de Usuarios**
+## **5. Reseñas y Opiniones de Usuarios**
 
 * Los compradores que adquieran vehículos a través de la plataforma deben tener la opción de dejar reseñas y valoraciones sobre el concesionario y el vehículo comprado.
 * Las reseñas deben ser visibles en las páginas de los vehículos para ayudar a otros compradores en el proceso de decisión.
 
-## **5. Notificaciones y Alertas**
+## **6. Notificaciones y Alertas**
 
 * El sistema debe enviar notificaciones automáticas a los concesionarios cuando se realice una compra, se programe una cita o se reciba una nueva valoración de cliente, mediante un mensaje de texto.
 
