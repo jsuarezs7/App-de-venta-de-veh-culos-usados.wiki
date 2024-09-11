@@ -8,3 +8,8 @@
 ## **2. Sistema de Búsqueda Avanzada**
 
 * Los compradores deben poder buscar vehículos utilizando filtros avanzados como marca, modelo, año, precio, kilometraje y otros criterios.
+
+## **3. Programación de Citas**
+
+* La plataforma debe incluir una herramienta para que los compradores potenciales puedan programar citas en línea con los concesionarios para ver los vehículos en persona o realizar una prueba de manejo.
+* Los concesionarios deben poder gestionar y confirmar las citas desde la plataforma.
