@@ -1,6 +1,10 @@
 # **Requerimientos Funcionales**
 
-## **1. Gestión de Inventario de Vehículos**
+
+## **1. Autenticación en la plataforma**
+* Los usuarios (administradores, vendedores, usuarios normales) se registran proporcionando su correo y una contraseña definida por el usuario.
+
+## **2. Gestión de Inventario de Vehículos**
 
 * La plataforma debe permitir que se puedan cargar, eliminar y modificar la información detallada de cada automóvil como lo son:
 
@@ -31,9 +35,6 @@
 
 
 * Los usuarios deben poder actualizar en cualquier momento la información de los vehículos.
-
-## **2. Autenticación en la plataforma**
-* Los usuarios (administradores, vendedores, usuarios normales) se registran proporcionando su correo y una contraseña definida por el usuario.
 
 ## **3. Sistema de Búsqueda Avanzada**
 
