@@ -11,7 +11,10 @@
 * Dirección de vivienda.(SOLO ADMINISTRADORES, VENDEDORES)
 
 
-## **2. Gestión de Inventario de Vehículos**
+## **2. ¿Cómo deben ser las fotos? Manual de fotografías**
+Mediante una guía informativa llamada **Guía para tomar fotos** Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores.
+
+## **3. Gestión de Inventario de Vehículos**
 
 * La plataforma debe permitir que se puedan cargar, eliminar y modificar la información detallada de cada automóvil como lo son:
 
