@@ -24,3 +24,12 @@
 * El sistema debe enviar notificaciones automáticas a los concesionarios cuando se realice una compra, se programe una cita o se reciba una nueva valoración de cliente, mediante un mensaje de texto.
 
 # **Requerimientos no Funcionales**
+
+## **1. Interfaz Intuitiva y Responsiva**
+
+* La plataforma debe ser accesible desde dispositivos móviles y computadoras de escritorio, asegurando una experiencia fluida y responsiva en cualquier dispositivo.
+* La interfaz debe ser intuitiva y fácil de usar, sin necesidad de conocimientos técnicos avanzados para gestionar el inventario o las campañas de marketing.
+
+## **2. Capacidad Multiusuario**
+
+* La plataforma debe permitir que varios usuarios dentro de un concesionario accedan a las funciones del sistema, con diferentes niveles de permisos para roles como administradores, vendedores y usuarios.
