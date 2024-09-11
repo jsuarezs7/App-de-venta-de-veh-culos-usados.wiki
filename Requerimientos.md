@@ -6,12 +6,16 @@
 
 **1. Características Físicas**
 Capacidad de carga: Peso máximo que puede transportar.
+
 Número de puertas: Puede ser un sedán de 4 puertas, un coupé de 2 puertas, etc.
+
 Número de asientos: Cantidad de asientos disponibles para los pasajeros.
 
 **2. Motor y Desempeño**
 Tipo de motor: Motor de combustión interna (gasolina o diésel), eléctrico o híbrido.
+
 Cilindrada: Volumen total de los cilindros del motor (ej. 2.0 litros).
+
 Potencia: Medida en caballos de fuerza (HP o kW).
 Consumo de combustible: Litros por cada 100 km o millas por galón.
 Velocidad máxima: Velocidad tope que puede alcanzar el vehículo.
