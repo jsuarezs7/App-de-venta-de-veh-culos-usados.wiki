@@ -68,4 +68,4 @@
 
 ## **2. Capacidad Multiusuario**
 
-* La plataforma debe permitir que varios usuarios dentro de un concesionario accedan a las funciones del sistema, con diferentes niveles de permisos para roles como administradores, vendedores y usuarios.
+* La plataforma debe permitir que varios usuarios dentro de un concesionario accedan a las funciones del sistema, con diferentes niveles de permisos para roles como administradores, vendedores y compradores.
