@@ -3,10 +3,12 @@
 ## **1. Gestión de Inventario de Vehículos**
 
 * La plataforma debe permitir que se puedan cargar la informacion detallada de cada automovil como lo son:
+
 **1. Características Físicas**
 Capacidad de carga: Peso máximo que puede transportar.
 Número de puertas: Puede ser un sedán de 4 puertas, un coupé de 2 puertas, etc.
 Número de asientos: Cantidad de asientos disponibles para los pasajeros.
+
 **2. Motor y Desempeño**
 Tipo de motor: Motor de combustión interna (gasolina o diésel), eléctrico o híbrido.
 Cilindrada: Volumen total de los cilindros del motor (ej. 2.0 litros).
@@ -15,11 +17,13 @@ Consumo de combustible: Litros por cada 100 km o millas por galón.
 Velocidad máxima: Velocidad tope que puede alcanzar el vehículo.
 Aceleración: Tiempo que tarda en alcanzar cierta velocidad (por ejemplo, de 0 a 100 km/h).
 Transmisión: Manual, automática, CVT, secuencial.
+
 **3. Seguridad**
 Frenos: ABS, frenos de disco, frenos de tambor, etc.
 Airbags: Número y ubicación de los airbags (frontal, lateral, cortina).
 Control de tracción y estabilidad: Sistemas que ayudan a mantener la estabilidad del vehículo.
 Sistemas de asistencia: Frenado de emergencia, asistente de mantenimiento de carril, control de crucero adaptativo, etc.
+
 **4. Tecnología y Confort**
 Sistema de infoentretenimiento: Pantalla táctil, compatibilidad con Apple CarPlay o Android Auto, sistema de sonido.
 Climatización: Aire acondicionado o climatizador automático, zonas de temperatura.
