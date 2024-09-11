@@ -5,11 +5,9 @@
 * La plataforma debe permitir que se puedan cargar la informacion detallada de cada automovil como lo son:
 
 **1. Características Físicas**
-Capacidad de carga: Peso máximo que puede transportar.
-
-Número de puertas: Puede ser un sedán de 4 puertas, un coupé de 2 puertas, etc.
-
-Número de asientos: Cantidad de asientos disponibles para los pasajeros.
+* Capacidad de carga: Peso máximo que puede transportar.
+* Número de puertas: Puede ser un sedán de 4 puertas, un coupé de 2 puertas, etc.
+* Número de asientos: Cantidad de asientos disponibles para los pasajeros.
 
 **2. Motor y Desempeño**
 Tipo de motor: Motor de combustión interna (gasolina o diésel), eléctrico o híbrido.
