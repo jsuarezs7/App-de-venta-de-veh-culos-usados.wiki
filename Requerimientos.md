@@ -26,6 +26,11 @@
 
 * El sistema debe enviar notificaciones automáticas a los concesionarios cuando se realice una compra, se programe una cita o se reciba una nueva valoración de cliente, mediante un mensaje de texto.
 
+## **7. Control de Disponibilidad de Vehículos**
+
+* El sistema debe permitir la gestión del stock de vehículos, mostrando en tiempo real la disponibilidad de cada unidad. Si un vehículo es vendido o reservado, debe desaparecer del inventario visible al público.
+* Los concesionarios deben poder marcar vehículos como "vendidos" o "reservados", y la plataforma debe actualizar la información de manera automática.
+
 # **Requerimientos no Funcionales**
 
 ## **1. Interfaz Intuitiva y Responsiva**
