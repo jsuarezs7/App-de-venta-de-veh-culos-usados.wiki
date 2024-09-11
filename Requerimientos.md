@@ -7,6 +7,7 @@
 * Nombre Completo
 * Fecha de nacimiento
 * Numero telefónico
+* Lugar de residencia
 * Fotografía de su documento de identidad por ambos lados (SOLO ADMINISTRADORES, VENDEDORES)
 * Dirección de vivienda.(SOLO ADMINISTRADORES, VENDEDORES)
 
@@ -16,7 +17,13 @@ Mediante una guía informativa llamada **Guía para tomar fotos** Se solicitaran
 
 ## **3. Gestión de Inventario de Vehículos**
 
-* La plataforma debe permitir que se puedan cargar, eliminar y modificar la información detallada de cada automóvil como lo son:
+* La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable y la información detallada de cada automóvil como lo son:
+
+* Marca (Información indispensable)
+* Modelo (Información indispensable)
+* Año (Información indispensable)
+* Valor (Información indispensable)
+* Kilometraje (Información indispensable) 
 
 **1. Características Físicas**
 * Capacidad de carga: Peso máximo que puede transportar.
