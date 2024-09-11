@@ -17,7 +17,7 @@ Mediante una guía informativa llamada **Guía para tomar fotos** Se solicitaran
 
 ## **3. Gestión de Inventario de Vehículos**
 
-* La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable y la información detallada de cada automóvil como lo son:
+* La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable de cada vehículo como lo es:
 
 * Marca y Modelo (Información indispensable)
 * Categoría como lo puede ser: Carro, moto, camión, maquinaria pesada, camioneta (Información indispensable)
@@ -25,8 +25,13 @@ Mediante una guía informativa llamada **Guía para tomar fotos** Se solicitaran
 * Kilometraje (Información indispensable) 
 * Valor (Información indispensable)
 * Color (Información indispensable)
+* Cantidad Puertas (Información indispensable)
+* Tipo de combustible (Información indispensable)
+* Departamento Donde se encuentra el vehículo (Información indispensable)
+* Ciudad Donde se encuentra el vehículo (Información indispensable)
+* Barrio Donde se encuentra el vehículo (Información indispensable)
 
-Adicionalmente se añadirá una caja de comentarios donde el Usuario administradores o vendedor puede añadir detalles de su vehículo.
+Adicionalmente se añadirá una caja de comentarios donde el Usuario administrador o vendedor puede añadir detalles de su vehículo.
 
 * Los usuarios deben poder actualizar en cualquier momento la información de los vehículos.
 
