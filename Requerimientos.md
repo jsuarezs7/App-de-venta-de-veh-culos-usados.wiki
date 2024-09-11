@@ -2,7 +2,14 @@
 
 
 ## **1. Autenticación en la plataforma**
-* Los usuarios (administradores, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los (administradores, vendedores, compradores).
+* Los usuarios (administradores, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, así como deben suministrar sus datos personales como lo son: 
+*
+Nombre Completo
+Fecha de nacimiento
+Numero telefónico
+Fotografía de su documento de identidad por ambos lados
+Dirección de vivienda.*
+
 
 ## **2. Gestión de Inventario de Vehículos**
 
