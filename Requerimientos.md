@@ -2,14 +2,14 @@
 
 
 ## **1. Autenticación en la plataforma**
-* Los usuarios (administradores, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (administradores, vendedores, compradores) deben suministrar sus datos personales como lo son: 
+* Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales como lo son: 
 
 * Nombre Completo
 * Fecha de nacimiento
 * Numero telefónico
 * Lugar de residencia
-* Fotografía de su documento de identidad por ambos lados (SOLO ADMINISTRADORES, VENDEDORES)
-* Dirección de vivienda.(SOLO ADMINISTRADORES, VENDEDORES)
+* Fotografía de su documento de identidad por ambos lados (SOLO Concesionario, VENDEDORES)
+* Dirección de vivienda.(SOLO Concesionarios, VENDEDORES)
 
 
 ## **2. ¿Cómo deben ser las fotos? Manual de fotografías**
@@ -31,29 +31,29 @@ Mediante una guía informativa llamada **Guía para tomar fotos** Se solicitaran
 * Ciudad Donde se encuentra el vehículo (Información indispensable)
 * Barrio Donde se encuentra el vehículo (Información indispensable)
 
-Adicionalmente se añadirá una caja de comentarios donde el Usuario administrador o vendedor puede añadir detalles de su vehículo.
+Adicionalmente se añadirá una caja de comentarios donde el Concesionario o vendedor puede añadir detalles de su vehículo.
 
-* Los usuarios deben poder actualizar en cualquier momento la información de los vehículos.
+* Los usuarios Concesionario o vendedores deben poder actualizar en cualquier momento la información de los vehículos.
 
-## **3. Sistema de Búsqueda Avanzada**
+## **4. Sistema de Búsqueda Avanzada**
 
-* Los compradores deben poder buscar vehículos utilizando filtros avanzados como marca, modelo, año, precio, kilometraje y otros criterios.
+* Los usuarios compradores. deben poder buscar vehículos utilizando filtros avanzados como marca, modelo, año, precio, kilometraje y otros criterios.
 
-## **4. Programación de Citas**
+## **5. Programación de Citas**
 
-* La plataforma debe incluir una herramienta para que los compradores potenciales puedan programar citas en línea con los concesionarios para ver los vehículos en persona o realizar una prueba de manejo.
-* Los concesionarios deben poder gestionar y confirmar las citas desde la plataforma.
+* La plataforma debe incluir puntos físicos para que los usuarios compradores puedan programar citas en línea con Los usuarios Concesionario o vendedores. para ver los vehículos en persona o realizar una prueba de manejo, Esto con el fin de que sea un entorno seguro.
+* Los Usuarios Concesionario o vendedores. Deben poder gestionar y confirmar las citas desde la plataforma.
 
-## **5. Reseñas y Opiniones de Usuarios**
+## **6. Reseñas y Opiniones de Usuarios**
 
 * Los compradores que adquieran vehículos a través de la plataforma deben tener la opción de dejar reseñas y valoraciones sobre el concesionario y el vehículo comprado.
 * Las reseñas deben ser visibles en las páginas de los vehículos para ayudar a otros compradores en el proceso de decisión.
 
-## **6. Notificaciones y Alertas**
+## **7. Notificaciones y Alertas**
 
 * El sistema debe enviar notificaciones automáticas a los concesionarios cuando se realice una compra, se programe una cita o se reciba una nueva valoración de cliente, mediante un mensaje de texto.
 
-## **7. Control de Disponibilidad de Vehículos**
+## **8. Control de Disponibilidad de Vehículos**
 
 * El sistema debe permitir la gestión del stock de vehículos, mostrando en tiempo real la disponibilidad de cada unidad. Si un vehículo es vendido o reservado, debe desaparecer del inventario visible al público.
 * Los concesionarios deben poder marcar vehículos como "vendidos" o "reservados", y la plataforma debe actualizar la información de manera automática.
