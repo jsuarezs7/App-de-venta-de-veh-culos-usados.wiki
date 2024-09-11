@@ -8,7 +8,7 @@
 * Fecha de nacimiento
 * Numero telefónico
 * Fotografía de su documento de identidad por ambos lados (SOLO ADMINISTRADORES, VENDEDORES)
-* Dirección de vivienda.(SOLO ADMINISTRADORES, VENDEDORES)*
+* Dirección de vivienda.(SOLO ADMINISTRADORES, VENDEDORES)
 
 
 ## **2. Gestión de Inventario de Vehículos**
