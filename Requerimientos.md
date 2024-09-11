@@ -13,3 +13,14 @@
 
 * La plataforma debe incluir una herramienta para que los compradores potenciales puedan programar citas en línea con los concesionarios para ver los vehículos en persona o realizar una prueba de manejo.
 * Los concesionarios deben poder gestionar y confirmar las citas desde la plataforma.
+
+## **4. Reseñas y Opiniones de Usuarios**
+
+* Los compradores que adquieran vehículos a través de la plataforma deben tener la opción de dejar reseñas y valoraciones sobre el concesionario y el vehículo comprado.
+* Las reseñas deben ser visibles en las páginas de los vehículos para ayudar a otros compradores en el proceso de decisión.
+
+## **5. Notificaciones y Alertas**
+
+* El sistema debe enviar notificaciones automáticas a los concesionarios cuando se realice una compra, se programe una cita o se reciba una nueva valoración de cliente, mediante un mensaje de texto.
+
+# **Requerimientos no Funcionales**
