@@ -2,7 +2,7 @@
 
 
 ## **1. Autenticación en la plataforma**
-* Los usuarios (administradores, vendedores, usuarios normales) se registran proporcionando su correo y una contraseña definida por el usuario.
+* Los usuarios (administradores, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los (administradores, vendedores, compradores).
 
 ## **2. Gestión de Inventario de Vehículos**
 
