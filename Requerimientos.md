@@ -2,7 +2,7 @@
 
 ## **1. Gestión de Inventario de Vehículos**
 
-* La plataforma debe permitir que se puedan cargar la informacion detallada de cada automovil como lo son:
+* La plataforma debe permitir que se puedan cargar, eliminar y modificar la información detallada de cada automóvil como lo son:
 
 **1. Características Físicas**
 * Capacidad de carga: Peso máximo que puede transportar.
@@ -13,8 +13,6 @@
 * Tipo de motor: Motor de combustión interna (gasolina o diésel), eléctrico o híbrido.
 * Cilindrada: Volumen total de los cilindros del motor (ej. 2.0 litros).
 * Potencia: Medida en caballos de fuerza (HP o kW).
-* Consumo de combustible: Litros por cada 100 km o millas por galón.
-* Velocidad máxima: Velocidad tope que puede alcanzar el vehículo.
 * Aceleración: Tiempo que tarda en alcanzar cierta velocidad (por ejemplo, de 0 a 100 km/h).
 * Transmisión: Manual, automática, CVT, secuencial.
 
@@ -25,15 +23,14 @@
 * Sistemas de asistencia: Frenado de emergencia, asistente de mantenimiento de carril, control de crucero adaptativo, etc.
 
 **4. Tecnología y Confort**
-* Sistema de infoentretenimiento: Pantalla táctil, compatibilidad con Apple CarPlay o Android Auto, sistema de sonido.
+* Sistema de entretenimiento: Pantalla táctil, compatibilidad con Apple CarPlay o Android Auto, sistema de sonido.
 * Climatización: Aire acondicionado o climatizador automático, zonas de temperatura.
 * Cámara de retroceso: Para asistencia en maniobras de estacionamiento.
 * Asientos: Ajustables eléctricamente, con calefacción o ventilación, tapizados en cuero o tela.
 * Sensores: Sensores de estacionamiento, sensor de lluvia, sensor de luces.
 
 
- modificar y eliminar información de los vehículos disponibles para la venta.
-* Los usuarios deben poder actualizar en cualquier momento la información de los vehículos, incluyendo fotos, descripción, precio, año, marca, modelo y kilometraje.
+* Los usuarios deben poder actualizar en cualquier momento la información de los vehículos.
 
 ## **2. Autenticación en la plataforma**
 * Los usuarios (administradores, vendedores, usuarios normales) se registran proporcionando su correo y una contraseña definida por el usuario.
