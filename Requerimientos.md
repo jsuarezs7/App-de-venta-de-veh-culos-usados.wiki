@@ -44,19 +44,20 @@ Adicionalmente se añadirá una caja de comentarios donde el Concesionario o ven
 * La plataforma debe incluir puntos físicos para que los usuarios compradores puedan programar citas en línea con Los usuarios Concesionario o vendedores. para ver los vehículos en persona o realizar una prueba de manejo, Esto con el fin de que sea un entorno seguro.
 * Los Usuarios Concesionario o vendedores. Deben poder gestionar y confirmar las citas desde la plataforma.
 
-## **6. Reseñas y Opiniones de Usuarios**
 
-* Los compradores que adquieran vehículos a través de la plataforma deben tener la opción de dejar reseñas y valoraciones sobre el concesionario y el vehículo comprado.
-* Las reseñas deben ser visibles en las páginas de los vehículos para ayudar a otros compradores en el proceso de decisión.
-
-## **7. Notificaciones y Alertas**
+## **6. Notificaciones y Alertas**
 
 * El sistema debe enviar notificaciones automáticas a los concesionarios cuando se realice una compra, se programe una cita o se reciba una nueva valoración de cliente, mediante un mensaje de texto.
 
-## **8. Control de Disponibilidad de Vehículos**
+## **7. Control de Disponibilidad de Vehículos**
 
 * El sistema debe permitir la gestión del stock de vehículos, mostrando en tiempo real la disponibilidad de cada unidad. Si un vehículo es vendido o reservado, debe desaparecer del inventario visible al público.
 * Los concesionarios deben poder marcar vehículos como "vendidos" o "reservados", y la plataforma debe actualizar la información de manera automática.
+
+## **8. Reseñas y Opiniones de Usuarios**
+
+* Los compradores que adquieran vehículos a través de la plataforma deben tener la opción de dejar reseñas y valoraciones sobre el concesionario y el vehículo comprado.
+* Las reseñas deben ser visibles en las páginas de los vehículos para ayudar a otros compradores en el proceso de decisión.
 
 # **Requerimientos no Funcionales**
 
