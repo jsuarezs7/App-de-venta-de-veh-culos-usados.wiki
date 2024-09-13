@@ -18,7 +18,7 @@
 | Actor | Sistema|
 | -----| ---- |
 | El usuario accede a la página de registro |  |
-| | < < Acción realizada por el sistema> >  |
+| Se da click en el botón de registrar  | |
 
 
 ## Excepciones
