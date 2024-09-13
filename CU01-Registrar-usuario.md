@@ -7,8 +7,8 @@
 | Datos salida| Mensaje (usuario creado correctamente) |
 | Actor | comprador, vendedor o concesionario |
 | Requerimiento  base  | RQ-01 |
-| Precondiciones  | El comprador no debe estar registrado en la plataforma |
-| Postcondiciones | El comprador queda registrado en la plataforma con una cuenta activa |
+| Precondiciones  | El usuario no debe estar registrado en la plataforma |
+| Postcondiciones | El usuario queda registrado en la plataforma con una cuenta activa |
 | Mockup| < < Imagen de referencia > > |
 
 ## Flujo
