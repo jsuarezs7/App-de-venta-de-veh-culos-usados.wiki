@@ -2,7 +2,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
-| Nombre | Registrar usuarios |
+| Nombre | Registrar usuario |
 | Descripción | El sistema permitirá el registro del usuario (comprador, vendedor o concesionario) ingresando un usuario y clave, junto con los demás datos solicitados  |
 | Datos salida| Mensaje (usuario creado correctamente) |
 | Actor | comprador, vendedor o concesionario |
