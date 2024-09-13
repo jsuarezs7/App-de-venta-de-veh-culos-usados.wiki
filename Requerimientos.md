@@ -3,8 +3,8 @@
 |---|----|--|--|
 |RQ-01| Autenticación en la plataforma Los usuarios se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios deben suministrar sus datos personales. |Desarrollador|Giovanny Briceño|
 |RQ-02|Manual de fotografías, Mediante una guía informativa llamada Guía para tomar fotos Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores. |Desarrollador|Giovanny Briceño|
-|RQ-03| Permitir que se actualice el inventario en el stock automáticamente después de una compra o una venta de un producto |Desarrollador|Giovanny Briceño|
-|RQ-04| Gestión de Inventario de Vehículos. La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable de cada vehículo. |Desarrollador|Giovanny Briceño|
+|RQ-03| Gestión de Inventario de Vehículos. La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable de cada vehículo. |Desarrollador|Giovanny Briceño|
+|RQ-04| Permitir que se actualice el inventario en el stock automáticamente después de una compra o una venta de un producto |Desarrollador|Giovanny Briceño|
 |RQ-05| Los usuarios Concesionario o vendedores deben poder actualizar en cualquier momento la información de los vehículos. |Desarrollador|Giovanny Briceño| 
 |RQ-06| El sistema debe enviar notificaciones automáticas a los concesionarios cuando se realice una compra, se programe una cita o se reciba una nueva valoración de cliente, mediante un mensaje de texto. |Desarrollador|Giovanny Briceño| 
 |RQ-07|El sistema debe permitir la gestión del stock de vehículos, mostrando en tiempo real la disponibilidad de cada unidad. Si un vehículo es vendido o reservado, debe desaparecer del inventario visible al público. |Desarrollador|Giovanny Briceño| 
