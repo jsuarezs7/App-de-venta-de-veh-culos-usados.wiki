@@ -1,40 +1,11 @@
 # **Requerimientos Funcionales**
 
 
-## **1. Autenticación en la plataforma**
-* Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales como lo son: 
-
-* Nombre Completo
-* Fecha de nacimiento
-* Numero telefónico
-* Lugar de residencia
-* Fotografía de su documento de identidad por ambos lados (SOLO Concesionario, VENDEDORES)
-* Dirección de vivienda.(SOLO Concesionarios, VENDEDORES)
+## **
 
 
-## **2. ¿Cómo deben ser las fotos? Manual de fotografías**
-Mediante una guía informativa llamada **Guía para tomar fotos** Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores.
-
-## **3. Gestión de Inventario de Vehículos**
-
-* La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable de cada vehículo como lo es:
-
-* Marca y Modelo (Información indispensable)
-* Categoría como lo puede ser: Carro, moto, camión, maquinaria pesada, camioneta (Información indispensable)
-* Año (Información indispensable)
-* Kilometraje (Información indispensable) 
-* Valor (Información indispensable)
-* Color (Información indispensable)
-* Cantidad Puertas (Información indispensable)
-* Tipo de combustible (Información indispensable)
-* Departamento Donde se encuentra el vehículo (Información indispensable)
-* Ciudad Donde se encuentra el vehículo (Información indispensable)
-* Barrio Donde se encuentra el vehículo (Información indispensable)
-
-Adicionalmente se añadirá una caja de comentarios donde el Concesionario o vendedor puede añadir detalles de su vehículo.
-
-* Los usuarios Concesionario o vendedores deben poder actualizar en cualquier momento la información de los vehículos.
-
+## **
+## **3. 
 ## **4. Sistema de Búsqueda Avanzada**
 
 * Los usuarios compradores. deben poder buscar vehículos utilizando filtros avanzados como marca, modelo, año, precio, kilometraje y otros criterios.
@@ -58,6 +29,68 @@ Adicionalmente se añadirá una caja de comentarios donde el Concesionario o ven
 
 * Los compradores que adquieran vehículos a través de la plataforma deben tener la opción de dejar reseñas y valoraciones sobre el concesionario y el vehículo comprado.
 * Las reseñas deben ser visibles en las páginas de los vehículos para ayudar a otros compradores en el proceso de decisión.
+
+|Código|Descripción|rol|Usuario funcional|
+|---|----|--|--|
+|RQ-01| Autenticación en la plataforma**
+* Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales como lo son: 
+
+* Nombre Completo
+* Fecha de nacimiento
+* Numero telefónico
+* Lugar de residencia
+* Fotografía de su documento de identidad por ambos lados (SOLO Concesionario, VENDEDORES)
+* Dirección de vivienda.(SOLO Concesionarios, VENDEDORES) productos.|Desarrollador|Giovanny Briceño|
+|RQ-02| 2. ¿Cómo deben ser las fotos? Manual de fotografías**
+Mediante una guía informativa llamada **Guía para tomar fotos** Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores.
+ |Desarrollador|Giovanny Briceño|
+|RQ-03| Permitir que se actualice el inventario en el stock automáticamente después de una compra o una venta de un producto |Desarrollador|Giovanny Briceño|
+|RQ-04| Gestión de Inventario de Vehículos**
+
+* La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable de cada vehículo como lo es:
+
+* Marca y Modelo (Información indispensable)
+* Categoría como lo puede ser: Carro, moto, camión, maquinaria pesada, camioneta (Información indispensable)
+* Año (Información indispensable)
+* Kilometraje (Información indispensable) 
+* Valor (Información indispensable)
+* Color (Información indispensable)
+* Cantidad Puertas (Información indispensable)
+* Tipo de combustible (Información indispensable)
+* Departamento Donde se encuentra el vehículo (Información indispensable)
+* Ciudad Donde se encuentra el vehículo (Información indispensable)
+* Barrio Donde se encuentra el vehículo (Información indispensable)
+
+Adicionalmente se añadirá una caja de comentarios donde el Concesionario o vendedor puede añadir detalles de su vehículo.
+
+* Los usuarios Concesionario o vendedores deben poder actualizar en cualquier momento la información de los vehículos.
+ |Desarrollador|Giovanny Briceño|
+|RQ-05| Editar y eliminar los datos de los proveedores específicamente los siguientes nombre, Teléfono, dirección, correo y producto a los Proveedores|Desarrollador|Giovanny Briceño| 
+|RQ-06| Autocompletar información de los proveedores ya registrados cuando se hace una compra nueva loos datos a recuperar son nombre, Teléfono, dirección, correo |Desarrollador|Giovanny Briceño|
+|RQ-07| Gestión de Compras Registrar compras de productos a proveedores, incluyendo la fecha, productos, cantidades, precios y actualización automática de estos mismos |Desarrollador|Giovanny Briceño|
+|RQ-08| Gestión de Ventas Registrar ventas de productos a clientes, detallando la fecha, productos, cantidades, precio y actualización automática de estos mismos |Desarrollador|Giovanny Briceño|
+|RQ-09| Gestión de Clientes Registrar los datos de los clientes, permitiendo su registro, edición y eliminación |Desarrollador|Giovanny Briceño|
+|RQ-10| Autocompletar información de los clientes ya registrados cuando se hace una venta nueva |Desarrollador|Giovanny Briceño|
+|RQ-11| Permitir la búsqueda y filtrado de productos, ventas y compras por diferentes criterios |Desarrollador|Giovanny Briceño|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 # **Requerimientos no Funcionales**
 
