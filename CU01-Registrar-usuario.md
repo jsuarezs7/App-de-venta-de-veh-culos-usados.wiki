@@ -19,6 +19,13 @@
 | -----| ---- |
 | El usuario accede a la página de registro |  |
 | Se da click en el botón de registrar  | |
+| | Se presenta un formulario solicitando la siguiente información:
+* Correo electrónico.
+* Contraseña.
+* Nombre completo.
+* Fecha de nacimiento.
+* Número telefónico.
+* Lugar de residencia.  | 
 
 
 ## Excepciones
