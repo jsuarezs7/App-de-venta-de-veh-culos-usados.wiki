@@ -32,7 +32,7 @@
 
 |Código|Descripción|rol|Usuario funcional|
 |---|----|--|--|
-|RQ-01| Autenticación en la plataforma**
+|RQ-01| Autenticación en la plataforma
 * Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales como lo son: 
 
 * Nombre Completo
@@ -41,11 +41,11 @@
 * Lugar de residencia
 * Fotografía de su documento de identidad por ambos lados (SOLO Concesionario, VENDEDORES)
 * Dirección de vivienda.(SOLO Concesionarios, VENDEDORES) productos.|Desarrollador|Giovanny Briceño|
-|RQ-02| 2. ¿Cómo deben ser las fotos? Manual de fotografías**
+|RQ-02| 2. ¿Cómo deben ser las fotos? Manual de fotografías
 Mediante una guía informativa llamada **Guía para tomar fotos** Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores.
  |Desarrollador|Giovanny Briceño|
 |RQ-03| Permitir que se actualice el inventario en el stock automáticamente después de una compra o una venta de un producto |Desarrollador|Giovanny Briceño|
-|RQ-04| Gestión de Inventario de Vehículos**
+|RQ-04| Gestión de Inventario de Vehículos
 
 * La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable de cada vehículo como lo es:
 
