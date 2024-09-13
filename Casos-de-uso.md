@@ -1,6 +1,6 @@
 |Código|Nombre|Prioridad|
 |---|----|---|
-|[CU01](CU01-Iniciar sesion)|Iniciar Sesión| Alta |
+|[CU01](CU01-Inicar-Sesion)|Iniciar Sesión| Alta |
 |[CU02](CU02-Crear-Producto)|Crear Producto| Alta|
 |[CU03](CU03-Editar-Productos)|Editar Productos|Alta|
 |[CU04](CU04-Eliminar-Productos)|Eliminar Productos|Media|
@@ -19,6 +19,3 @@
 |[CU017](CU17-Autocompletar-Datos-CV)|Autocompletar Datos CV|Media|
 |[CU018](CU18-Buscar-Informacion)|Buscar Información|Alta|
 |[CU019](CU19-Filtrar-Informacion)|Filtrar Información|Alta|
-
-
-
