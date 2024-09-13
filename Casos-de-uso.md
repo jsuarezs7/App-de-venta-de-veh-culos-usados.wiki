@@ -2,8 +2,8 @@
 |---|----|---|
 |[CU01](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU01-Registrar-usuario)|Registrar usuario| Alta |
 |[CU02](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU02-Ingreso-a-la-plataforma)|Ingreso a la plataforma| Alta|
-|[CU03](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU03-Consultar-Gu%C3%ADa-para-Tomar-Fotos)|Consultar Guía para Tomar Fotos|Alta|
-|[CU04](CU04-Eliminar-Productos)|Eliminar Productos|Media|
+|[CU03](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU03-Consultar-Gu%C3%ADa-para-Tomar-Fotos)|Consultar Guía para Tomar Fotos|Medio|
+|[CU04](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU04-Cargar-Informaci%C3%B3n-de-Veh%C3%ADculo)|Cargar Información de Vehículo|Media|
 |[CU05](CU05-Actualizar-Stock)|Permitir Actualizar Stock|Alta|
 |[CU06](CU06-Registrar-Proveedor)|Registrar Proveedor|Media|
 |[CU07](CU07-Editar-Proveedor)|Editar Proveedor|Media|
