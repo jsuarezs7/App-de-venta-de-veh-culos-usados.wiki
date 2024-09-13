@@ -1,6 +1,6 @@
 |Código|Nombre|Prioridad|
 |---|----|---|
-|[CU01](CU01-Inicar-Sesion)|Iniciar Sesión| Alta |
+||Registrar usuario| Alta |
 |[CU02](CU02-Crear-Producto)|Crear Producto| Alta|
 |[CU03](CU03-Editar-Productos)|Editar Productos|Alta|
 |[CU04](CU04-Eliminar-Productos)|Eliminar Productos|Media|
