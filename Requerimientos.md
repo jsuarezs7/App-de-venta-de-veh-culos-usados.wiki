@@ -1,8 +1,8 @@
 # **Requerimientos Funcionales**
-
-
-
-## **5. Programación de Citas**
+|Código|Descripción|rol|Usuario funcional|
+|---|----|--|--|
+|RQ-01| Autenticación en la plataforma
+ Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales. |Desarrollador|Giovanny Briceño|
 
 * La plataforma debe incluir puntos físicos para que los usuarios compradores puedan programar citas en línea con Los usuarios Concesionario o vendedores. para ver los vehículos en persona o realizar una prueba de manejo, Esto con el fin de que sea un entorno seguro.
 * Los Usuarios Concesionario o vendedores. Deben poder gestionar y confirmar las citas desde la plataforma.
@@ -22,10 +22,7 @@
 * Los compradores que adquieran vehículos a través de la plataforma deben tener la opción de dejar reseñas y valoraciones sobre el concesionario y el vehículo comprado.
 * Las reseñas deben ser visibles en las páginas de los vehículos para ayudar a otros compradores en el proceso de decisión.
 
-|Código|Descripción|rol|Usuario funcional|
-|---|----|--|--|
-|RQ-01| Autenticación en la plataforma
- Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales.|Desarrollador|Giovanny Briceño|
+
 |RQ-02| 2. ¿Cómo deben ser las fotos? Manual de fotografías
 Mediante una guía informativa llamada Guía para tomar fotos Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores.
  |Desarrollador|Giovanny Briceño|
