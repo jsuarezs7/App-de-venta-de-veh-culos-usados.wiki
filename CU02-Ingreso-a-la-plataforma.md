@@ -4,6 +4,7 @@
 | Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
 | Nombre | Ingreso a la plataforma |
 | Descripción | El sistema permitirá el inicio de sesión del usuario (comprador, vendedor o concesionario) ingresando un usuario y clave previamente creados  |
+|Datos entrada| Usuario y Contraseña |
 | Datos salida| Mensaje (inicio de sesión correcto o credenciales incorrectas) |
 | Actor | comprador, vendedor o concesionario |
 | Requerimiento  base  | RQ-01 |
