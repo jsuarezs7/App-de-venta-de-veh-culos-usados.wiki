@@ -16,7 +16,6 @@
 | Actor | Sistema|
 | -----| ---- |
 | El usuario accede a la página de registro |  |
-| Se da click en el botón de registrar  | |
 | | Se presenta un formulario solicitando la información para el registro |
 | | El sistema valida que todos los campos obligatorios están completos y que el usuario no está registrado |
 | | El sistema registra al comprador y presenta el mensaje de confirmación |
