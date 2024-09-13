@@ -3,14 +3,14 @@
 
 | Campo| Información|
 | -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
+| Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
+| Nombre | registrar usuarios |
+| Descripción | El sistema permitirá el registro del usuario (comprador, vendedor o concesionario) ingresando un usuario y clave  |
+| Datos salida| Mensaje (usuario creado correctamente) |
+| Actor | comprador, vendedor o concesionario |
+| Requerimiento  base  | RQ-01 |
+| Precondiciones  | El comprador no debe estar registrado en la plataforma |
+| Postcondiciones | El comprador queda registrado en la plataforma con una cuenta activa |
 | Mockup| < < Imagen de referencia > > |
 
 ## Flujo
