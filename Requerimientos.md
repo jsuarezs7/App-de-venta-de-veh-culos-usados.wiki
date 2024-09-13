@@ -1,14 +1,6 @@
 # **Requerimientos Funcionales**
 
 
-## **
-
-
-## **
-## **3. 
-## **4. Sistema de Búsqueda Avanzada**
-
-* Los usuarios compradores. deben poder buscar vehículos utilizando filtros avanzados como marca, modelo, año, precio, kilometraje y otros criterios.
 
 ## **5. Programación de Citas**
 
@@ -33,16 +25,10 @@
 |Código|Descripción|rol|Usuario funcional|
 |---|----|--|--|
 |RQ-01| Autenticación en la plataforma
-* Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales como lo son: 
-
-* Nombre Completo
-* Fecha de nacimiento
-* Numero telefónico
-* Lugar de residencia
-* Fotografía de su documento de identidad por ambos lados (SOLO Concesionario, VENDEDORES)
-* Dirección de vivienda.(SOLO Concesionarios, VENDEDORES) productos.|Desarrollador|Giovanny Briceño|
+ Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales como lo son: 
+.|Desarrollador|Giovanny Briceño|
 |RQ-02| 2. ¿Cómo deben ser las fotos? Manual de fotografías
-Mediante una guía informativa llamada **Guía para tomar fotos** Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores.
+Mediante una guía informativa llamada Guía para tomar fotos Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores.
  |Desarrollador|Giovanny Briceño|
 |RQ-03| Permitir que se actualice el inventario en el stock automáticamente después de una compra o una venta de un producto |Desarrollador|Giovanny Briceño|
 |RQ-04| Gestión de Inventario de Vehículos
@@ -62,6 +48,7 @@ Mediante una guía informativa llamada **Guía para tomar fotos** Se solicitaran
 * Barrio Donde se encuentra el vehículo (Información indispensable)
 
 Adicionalmente se añadirá una caja de comentarios donde el Concesionario o vendedor puede añadir detalles de su vehículo.
+Los usuarios compradores. deben poder buscar vehículos utilizando filtros avanzados como marca, modelo, año, precio, kilometraje y otros criterios.
 
 * Los usuarios Concesionario o vendedores deben poder actualizar en cualquier momento la información de los vehículos.
  |Desarrollador|Giovanny Briceño|
