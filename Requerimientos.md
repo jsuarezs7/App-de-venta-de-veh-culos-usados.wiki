@@ -1,8 +1,8 @@
 # **Requerimientos Funcionales**
 |Código|Descripción|rol|Usuario funcional|
 |---|----|--|--|
-|RQ-01| Autenticación en la plataforma Los usuarios se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios deben suministrar sus datos personales. |Desarrollador|Juan/Nicolas|
-|RQ-02|Manual de fotografías, Mediante una guía informativa llamada Guía para tomar fotos Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores. |Desarrollador|Juan/Nicolas|
+|RQ-01| Autenticación en la plataforma Los usuarios se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios deben suministrar sus datos personales. |Consecionario/ Vendedor /Comprador|Juan/Nicolas|
+|RQ-02|Manual de fotografías, Mediante una guía informativa llamada Guía para tomar fotos Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores. |Consecionario/ Vendedor /Comprador||Juan/Nicolas|
 |RQ-03| Gestión de Inventario de Vehículos. La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable de cada vehículo. |Desarrollador|Juan/Nicolas|
 |RQ-04| Permitir que se actualice el inventario en el stock automáticamente después de una compra o una venta de un producto |Desarrollador|Juan/Nicolas|
 |RQ-05| Los usuarios Concesionario o vendedores deben poder actualizar en cualquier momento la información de los vehículos. |Desarrollador|Juan/Nicolas| 
