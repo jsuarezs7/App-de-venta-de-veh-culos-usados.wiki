@@ -12,12 +12,9 @@
 
 
 # **Requerimientos no Funcionales**
+|Código|Descripción|rol|Usuario funcional|
+|---|----|--|--|
 
-## **1. Interfaz Intuitiva y Responsiva**
+|RQ-01|Interfaz Intuitiva y Responsiva. La plataforma debe ser accesible desde dispositivos móviles y computadoras de escritorio, asegurando una experiencia fluida y responsiva en cualquier dispositivo.La interfaz debe ser intuitiva y fácil de usar, sin necesidad de conocimientos técnicos avanzados para gestionar el inventario o las campañas de marketing.|Desarrollador|Giovanny Briceño|
 
-* La plataforma debe ser accesible desde dispositivos móviles y computadoras de escritorio, asegurando una experiencia fluida y responsiva en cualquier dispositivo.
-* La interfaz debe ser intuitiva y fácil de usar, sin necesidad de conocimientos técnicos avanzados para gestionar el inventario o las campañas de marketing.
-
-## **2. Capacidad Multiusuario**
-
-* La plataforma debe permitir que varios usuarios dentro de un concesionario accedan a las funciones del sistema, con diferentes niveles de permisos para roles como administradores, vendedores y compradores.
+|RQ-02|Capacidad Multiusuario La plataforma debe permitir que varios usuarios dentro de un concesionario accedan a las funciones del sistema, con diferentes niveles de permisos para roles como administradores, vendedores y compradores.|Desarrollador|Giovanny Briceño|
