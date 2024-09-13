@@ -1,30 +1,26 @@
 # **Casos de uso**
 
-### Almacenar un destino de viaje
-## Identificación
+|Código|Nombre|Prioridad|
+|---|----|---|
+|[CU01](CU01-Inicar-Sesion)|Iniciar Sesión| Alta |
+|[CU02](CU02-Crear-Producto)|Crear Producto| Alta|
+|[CU03](CU03-Editar-Productos)|Editar Productos|Alta|
+|[CU04](CU04-Eliminar-Productos)|Eliminar Productos|Media|
+|[CU05](CU05-Actualizar-Stock)|Permitir Actualizar Stock|Alta|
+|[CU06](CU06-Registrar-Proveedor)|Registrar Proveedor|Media|
+|[CU07](CU07-Editar-Proveedor)|Editar Proveedor|Media|
+|[CU08](CU08-Eliminar-Proveedor)|Eliminar Proveedor|Baja|
+|[CU09](CU09-Autocompletar-Datos-PC)|Autocompletar Datos PC|Media|
+|[CU010](CU10-Registrar-Compra)|Registrar Compra|Alta|
+|[CU011](CU11-Actualizar-Inventario-C)|Actualizar inventario C|Alta|
+|[CU012](CU12-Registrar-Venta-)|Registrar Venta|Alta|
+|[CU013](CU13-Actualizar-Inventario-V)|Actualizar inventario V|Alta|
+|[CU014](CU14-Registrar-Cliente)|Registrar Cliente|Media|
+|[CU015](CU15-Editar-Cliente)|Editar Cliente|Media|
+|[CU016](CU16-Eliminar-Cliente)|Eliminar Cliente|Baja|
+|[CU017](CU17-Autocompletar-Datos-CV)|Autocompletar Datos CV|Media|
+|[CU018](CU18-Buscar-Informacion)|Buscar Información|Alta|
+|[CU019](CU19-Filtrar-Informacion)|Filtrar Información|Alta|
 
-| Campo| Información|
-| -----| ---- |
-| Autor | @usuario - fecha en formato dd/MM/yyyy |
-| Nombre | < < Nombre corto con verbo en infinitivo > > |
-| Descripción | < < Detalle > > |
-| Datos salida| < < Listado o N/A > >  |
-| Actor | < < rol que ejecuta > >|
-| Requerimiento  base  | < < Código de requerimiento asociado > >|
-| Precondiciones  | < < Listado o N/A > > |
-| Postcondiciones | < < Listado o N/A > >  |
-| Mockup| < < Imagen de referencia > > |
-
-## Flujo
-
-| Actor | Sistema|
-| -----| ---- |
-| < < #. Acción realizada por el actor > > |  |
-| | < < Acción realizada por el sistema> >  |
 
 
-## Excepciones
-
-| Paso | Solución|
-| -----| ---- |
-| < < #. descripción del fallo > > |< < #. descripción de la solución > > |
