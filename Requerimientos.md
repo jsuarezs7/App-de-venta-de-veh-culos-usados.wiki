@@ -1,8 +1,7 @@
 # **Requerimientos Funcionales**
 |Código|Descripción|rol|Usuario funcional|
 |---|----|--|--|
-|RQ-01| Autenticación en la plataforma
- Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales. |Desarrollador|Giovanny Briceño|
+|RQ-01| Autenticación en la plataforma Los usuarios se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios deben suministrar sus datos personales. |Desarrollador|Giovanny Briceño|
 
 * La plataforma debe incluir puntos físicos para que los usuarios compradores puedan programar citas en línea con Los usuarios Concesionario o vendedores. para ver los vehículos en persona o realizar una prueba de manejo, Esto con el fin de que sea un entorno seguro.
 * Los Usuarios Concesionario o vendedores. Deben poder gestionar y confirmar las citas desde la plataforma.
