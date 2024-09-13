@@ -25,8 +25,7 @@
 |Código|Descripción|rol|Usuario funcional|
 |---|----|--|--|
 |RQ-01| Autenticación en la plataforma
- Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales como lo son: 
-.|Desarrollador|Giovanny Briceño|
+ Los usuarios (Concesionario, vendedores, compradores) se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios (Concesionario, vendedores, compradores) deben suministrar sus datos personales.|Desarrollador|Giovanny Briceño|
 |RQ-02| 2. ¿Cómo deben ser las fotos? Manual de fotografías
 Mediante una guía informativa llamada Guía para tomar fotos Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores.
  |Desarrollador|Giovanny Briceño|
