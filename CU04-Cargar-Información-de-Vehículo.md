@@ -7,7 +7,7 @@
 |Datos entrada| Datos del vehículo |
 | Datos salida| Mensaje (Vehículo correctamente registrado), se visualiza una previa de la información del vehículo |
 | Actor | vendedor/concesionario |
-| Requerimiento  base  | RQ-01 |
+| Requerimiento  base  | RQ-03 |
 | Precondiciones  | El concesionario o vendedor debe estar autenticado |
 | Postcondiciones | El vehículo ha sido registrado en el inventario de la plataforma |
 | Mockup| < < Imagen de referencia > > |
