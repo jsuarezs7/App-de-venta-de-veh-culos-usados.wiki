@@ -1,6 +1,6 @@
 |Código|Nombre|Prioridad|
 |---|----|---|
-|[https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU01-Registrar-usuario](CU01-Registrar caso)|Registrar usuario| Alta |
+|[CU01-Registrar caso](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU01-Registrar-usuario)|Registrar usuario| Alta |
 |[CU02](CU02-Crear-Producto)|Crear Producto| Alta|
 |[CU03](CU03-Editar-Productos)|Editar Productos|Alta|
 |[CU04](CU04-Eliminar-Productos)|Eliminar Productos|Media|
