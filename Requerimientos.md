@@ -3,6 +3,7 @@
 |---|----|--|--|
 |RQ-01| Autenticación en la plataforma Los usuarios se registran proporcionando su correo y una contraseña definida por los mismos para evitar cuentas fraudulentas, los usuarios deben suministrar sus datos personales. |Desarrollador|Giovanny Briceño|
 |RQ-02|Manual de fotografías, Mediante una guía informativa llamada Guía para tomar fotos Se solicitaran los requerimientos de como deben ser las fotografías mismas, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores. |Desarrollador|Giovanny Briceño|
+|RQ-03| Permitir que se actualice el inventario en el stock automáticamente después de una compra o una venta de un producto |Desarrollador|Giovanny Briceño|
 
 * La plataforma debe incluir puntos físicos para que los usuarios compradores puedan programar citas en línea con Los usuarios Concesionario o vendedores. para ver los vehículos en persona o realizar una prueba de manejo, Esto con el fin de que sea un entorno seguro.
 * Los Usuarios Concesionario o vendedores. Deben poder gestionar y confirmar las citas desde la plataforma.
@@ -23,7 +24,7 @@
 * Las reseñas deben ser visibles en las páginas de los vehículos para ayudar a otros compradores en el proceso de decisión.
 
 
-|RQ-03| Permitir que se actualice el inventario en el stock automáticamente después de una compra o una venta de un producto |Desarrollador|Giovanny Briceño|
+
 |RQ-04| Gestión de Inventario de Vehículos
 
 * La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable de cada vehículo como lo es:
