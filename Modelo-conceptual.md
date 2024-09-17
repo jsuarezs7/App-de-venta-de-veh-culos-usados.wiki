@@ -1,3 +1,3 @@
 # **Modelo conceptual**
 
-![Modelo conceptual](https://lh3.googleusercontent.com/chat_attachment/AP1Ws4ve84Gw89W2Rj9forly2rnF7JPbrCPU0z0cBQHdfGnT2RNz8i3RicZTMd0reSXD3wkAfW4My7eq-dzUxEfJQwjELKNqY1xlPWzkQKBFeuPK5eaAO-3ES2Ayfcit_4-EcUvQ9Vn8LSYCfitH9X7fZaYDW8ndnyG1CHqoo-LS2lfxA19m4reEhCPVeXyAki1DNWa-cvw2oUnqe1_a8_W57FGaN35spyyWFK-t4PFEuUnTmugyV59XhKQWlp48MdISQG-kTDrvxcO1NPo_k4Jh8hqHtIU7m8tGeSeVf-m__uNkknnnnQ2sjTkhBO2BT5Ri7hc=w512)
+![unnamed](https://github.com/user-attachments/assets/e4b9d0b8-2db6-4b9d-8350-56508092b380)
