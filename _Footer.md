@@ -1,0 +1,1 @@
+![](Captura de pantalla 2024-09-10 141800)
