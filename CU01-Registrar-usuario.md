@@ -3,10 +3,10 @@
 | -----| ---- |
 | Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
 | Nombre | Registrar usuario |
-| Descripción | El sistema permitirá el registro del usuario (comprador, vendedor o concesionario) ingresando un usuario y clave, junto con los demás datos solicitados, como lo son dirección, teléfono y ciudad de residencia pero estos solo para usuarios vendedor y concesionario.  |
+| Descripción | El sistema permitirá el registro del usuario (comprador o vendedor) ingresando un usuario y clave, junto con los demás datos solicitados, como lo son dirección, teléfono y ciudad de residencia pero estos solo para usuarios vendedor. |
 |Datos entrada| Registrar datos solicitados |
 | Datos salida| Mensaje (usuario creado correctamente) |
-| Actor | comprador, vendedor o concesionario |
+| Actor | comprador o vendedor |
 | Requerimiento  base  | RQ-01 |
 | Precondiciones  | El usuario no debe estar registrado en la plataforma |
 | Postcondiciones | El usuario queda registrado en la plataforma con una cuenta activa |
