@@ -6,7 +6,7 @@
 | Descripción |Digitar credenciales previamente registradas como lo son usuario y contraseña si las credenciales son correctas se ingresa a su sesión, si no error  |
 |Datos entrada| Usuario y Contraseña |
 | Datos salida| Mensaje (inicio de sesión correcto o credenciales incorrectas) |
-| Actor | comprador, vendedor o concesionario |
+| Actor | comprador o vendedor |
 | Requerimiento  base  | RQ-01 |
 | Precondiciones  | El usuario debe estar registrado |
 | Postcondiciones | El usuario accede a su cuenta en la plataforma |
