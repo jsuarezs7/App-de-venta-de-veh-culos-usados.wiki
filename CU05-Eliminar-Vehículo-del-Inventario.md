@@ -3,7 +3,7 @@
 | -----| ---- |
 | Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
 | Nombre | Eliminar Vehículo del Inventario |
-| Descripción | El concesionario o vendedor puede eliminar un vehículo del inventario  |
+| Descripción | El concesionario o vendedor puede eliminar un vehículo del inventario, esto yendo al inventario de vehículos cargados y seleccionándolo para luego presionar el botón de eliminar. |
 |Datos entrada| Eliminar usuario |
 | Datos salida| Vehículo eliminado del sistema |
 | Actor | vendedor/concesionario |
