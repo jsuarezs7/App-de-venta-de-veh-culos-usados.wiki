@@ -5,7 +5,7 @@
 |RQ-02|Manual de fotografías, Mediante una guía informativa llamada Guía para tomar fotos Se solicitaran los requerimientos de como deben ser las fotografías a los automóviles, esto con el fin de garantizar una correcta visibilidad a los usuarios compradores. |Vendedor / Comprador||Juan/Nicolas|
 |RQ-03| Gestión de Inventario de Vehículos. La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable de cada vehículo. | Vendedor / Comprador|Juan/Nicolas|
 |RQ-04| Permitir que se actualice el inventario en el stock automáticamente después de una compra o una venta de un producto | Vendedor / Comprador|Juan/Nicolas|
-|RQ-05| Los usuarios Concesionario o vendedores deben poder actualizar en cualquier momento la información de los vehículos. | Vendedor / Comprador|Juan/Nicolas| 
+|RQ-05| Los usuarios vendedores deben poder actualizar en cualquier momento la información de los vehículos. | Vendedor / Comprador|Juan/Nicolas| 
 |RQ-06| El sistema debe enviar notificaciones automáticas a los concesionarios cuando se realice una compra, se programe una cita o se reciba una nueva valoración de cliente, mediante un mensaje de texto. |Vendedor / Comprador|Juan/Nicolas| 
 |RQ-07|El sistema debe permitir la gestión del stock de vehículos, mostrando en tiempo real la disponibilidad de cada unidad. Si un vehículo es vendido o reservado, debe desaparecer del inventario visible al público. |Vendedor / Comprador|Juan/Nicolas| 
 |RQ-08|Reseñas y Opiniones de Usuarios, Los compradores que adquieran vehículos a través de la plataforma deben tener la opción de dejar reseñas y valoraciones sobre el concesionario y el vehículo comprado.|Vendedor / Comprador|Juan/Nicolas| 
