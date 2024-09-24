@@ -3,7 +3,7 @@
 | -----| ---- |
 | Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
 | Nombre | Consultar Guía para Tomar Fotos |
-| Descripción | Concesionarios y vendedores consultan la guía para conocer los requisitos de las fotografías de los automóviles.  |
+| Descripción | Concesionarios y vendedores consultan la guía para conocer los requisitos de las fotografías de los automóviles. Al darle al botón de consultar guía, automáticamente abrirá una nueva ventana donde estará la guía junto con la información y guía para tomar las fotos de los automóviles.  |
 |Datos entrada| N/A |
 | Datos salida| Descarga del archivo con la guía |
 | Actor | Concesionario/Vendedor |
