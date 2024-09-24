@@ -3,7 +3,7 @@
 | -----| ---- |
 | Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
 | Nombre | Cargar Información de Vehículo |
-| Descripción | El concesionario puede cargar la información indispensable de un vehículo en el inventario  |
+| Descripción | El concesionario o vendedor puede cargar la información indispensable de un vehículo en el inventario, en este caso datos como la placa, fotos del vehículo, descripciones mecánicas del vehículo, y otros datos que consideren importantes para la información del vehículo  |
 |Datos entrada| Datos del vehículo |
 | Datos salida| Mensaje (Vehículo correctamente registrado), se visualiza una previa de la información del vehículo |
 | Actor | vendedor/concesionario |
