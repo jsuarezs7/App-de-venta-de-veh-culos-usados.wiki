@@ -3,9 +3,9 @@
 | -----| ---- |
 | Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
 | Nombre | Modificar Información de Vehículo |
-| Descripción | El concesionario puede modificar la información de un vehículo en el inventario  |
+| Descripción | El concesionario o vendedor podrá modificar un vehículo del inventario, esto yendo al inventario de vehículos cargados y seleccionándolo para luego presionar el botón de modificar información, permitiendo así modificar información como el precio, kilometraje, etc.  |
 |Datos entrada| Modificación de vehículo, datos a modificar |
-| Datos salida| Mensaje (Información del vehículo actualizada correctamente), se visualiza la nueva informacion |
+| Datos salida| Mensaje (Información del vehículo actualizada correctamente), se visualiza la nueva información |
 | Actor | Concesionario/Vendedor |
 | Requerimiento  base  | RQ-03 |
 | Precondiciones  | El concesionario o vendedor debe estar autenticado, el vehículo debe estar previamente registrado en el inventario |
