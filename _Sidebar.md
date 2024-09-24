@@ -3,7 +3,7 @@
 * [Enunciado del proyecto](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Enunciado-del-proyecto)
 * [Modelo conceptual](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Modelo-conceptual)
 
-**
+***
 **Análisis**
 
 * [Requerimientos](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Requerimientos)
