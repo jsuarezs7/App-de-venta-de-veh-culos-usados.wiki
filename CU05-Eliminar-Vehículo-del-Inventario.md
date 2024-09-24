@@ -8,7 +8,7 @@
 | Datos salida| Vehículo eliminado del sistema |
 | Actor | vendedor |
 | Requerimiento  base  | RQ-03 |
-| Precondiciones  |El concesionario o vendedor debe estar autenticado, el vehículo debe estar previamente registrado en el inventario|
+| Precondiciones  |El vendedor debe estar autenticado, el vehículo debe estar previamente registrado en el inventario|
 | Postcondiciones | El vehículo ha sido eliminado del inventario |
 | Mockup| < < Imagen de referencia > > |
 
