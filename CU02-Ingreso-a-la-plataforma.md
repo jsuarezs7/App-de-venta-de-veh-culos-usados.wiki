@@ -3,7 +3,7 @@
 | -----| ---- |
 | Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
 | Nombre | Ingreso a la plataforma |
-| Descripción | El sistema permitirá el inicio de sesión del usuario (comprador, vendedor o concesionario) ingresando un usuario y clave previamente creados  |
+| Descripción |Digitar credenciales previamente registradas como lo son usuario y contraseña si las credenciales son correctas se ingresa a su sesión, si no error  |
 |Datos entrada| Usuario y Contraseña |
 | Datos salida| Mensaje (inicio de sesión correcto o credenciales incorrectas) |
 | Actor | comprador, vendedor o concesionario |
