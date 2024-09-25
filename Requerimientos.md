@@ -6,7 +6,7 @@
 |RQ-03| Gestión de Inventario de Vehículos. La plataforma debe permitir que se puedan cargar, eliminar y modificar la información indispensable de cada vehículo. | Vendedor / Comprador|Juan/Nicolas|
 |RQ-04| Permitir que se actualice el inventario en el stock automáticamente después de una compra o una venta de un producto | Vendedor / Comprador|Juan/Nicolas|
 |RQ-05| El sistema debe enviar notificaciones automáticas a los concesionarios cuando se realice una compra o se programe una cita mediante un mensaje de texto. |Vendedor / Comprador|Juan/Nicolas| 
-|RQ-06|Reseñas y Opiniones de Usuarios, Los compradores que adquieran vehículos a través de la plataforma deben tener la opción de dejar reseñas y valoraciones sobre el concesionario y el vehículo comprado.|Vendedor / Comprador|Juan/Nicolas| 
+|RQ-06|Los usuarios podrán buscar todos los vehículos disponibles junto con un filtro que si desea utilizarla puede hacer una búsqueda más a detalle de lo que desea, esta se hará por: Marca, Modelo, Año, Estado, Rango de precios|Vendedor / Comprador|Juan/Nicolas| 
 
 
 # **Requerimientos no Funcionales**
