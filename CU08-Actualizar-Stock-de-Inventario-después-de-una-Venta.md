@@ -2,14 +2,14 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
-| Nombre | Actualizar Stock de Inventario después de una Venta |
-| Descripción | El sistema actualiza automáticamente el inventario de vehículos tras una venta  |
-|Datos entrada| Confirmar disponibilidad del vehículo para la venta |
-| Datos salida| Mensaje (Venta confirmada), citación para entrega del vehículo |
-| Actor | Concesionario/Vendedor |
-| Requerimiento  base  | RQ-04 |
-| Precondiciones  | El Concesionario o Vendedor debe haber finalizado el proceso de venta, el vehículo debe estar previamente registrado en el inventario |
-| Postcondiciones | El stock del vehículo ha sido actualizado en el inventario de la plataforma, se ha reflejado la venta de vehículos en el sistema |
+| Nombre | Programar cita para una compra |
+| Descripción | El comprador presionara el botón de agendar cita el cual después de presionarlo le solicitara una fecha para la programación de una cita con el vendedor |
+|Datos entrada| Fecha para la programación de la cita |
+| Datos salida| Cita enviada al vendedor (espera por confirmación del vendedor) |
+| Actor | Comprador |
+| Requerimiento  base  | RQ-05 |
+| Precondiciones  | El comprador debe estar previamente registrado |
+| Postcondiciones | N/A |
 | Mockup| < < Imagen de referencia > > |
 
 ## Flujo
@@ -17,10 +17,9 @@
 | Actor | Sistema|
 | -----| ---- |
 | El comprador selecciona un vehículo del inventario |  |
-| El comprador realiza la compra a través del sistema | |
-| El concesionario o vendedor confirma la venta | |
-|  | El sistema automáticamente actualiza el inventario, reduciendo el stock de vehículos disponibles | 
-|  | El sistema muestra un mensaje confirmando la venta y la actualización del inventario | 
+| El comprador presiona el botón de programar cita | |
+| | El comprador selecciona la fecha para la cita |
+|  | El sistema envía un mensaje de texto al vendedor con la programación de la cita solicitada por el comprador | 
 
 
 
