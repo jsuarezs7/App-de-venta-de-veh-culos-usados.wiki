@@ -18,7 +18,7 @@
 | -----| ---- |
 | El comprador programa una cita (para revisión de vehículo, prueba de manejo, etc.). |  |
 | | El sistema envía un mensaje de texto al concesionario con los detalles de la cita (fecha, hora, y datos del cliente). |
-| |El concesionario recibe la notificación |
+| El vendedor recibe la notificación | |
 |  | Si el número de teléfono del vendedor o comprador no está disponible, el sistema marca un error de envío y registra la falla en los logs| 
 
 
