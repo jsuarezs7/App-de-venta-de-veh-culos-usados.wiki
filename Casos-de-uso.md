@@ -9,7 +9,7 @@
 |[CU07](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU08-Programar-cita-para-una-compra)|Programar cita para una compra|Media|
 |[CU08](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU10-Enviar-notificaci%C3%B3n-de-programaci%C3%B3n-de-cita)|Enviar notificación de programación de cita|Media|
 |[CU09](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU09-Enviar-mensaje-de-texto-por-compra-de-veh%C3%ADculo)|Enviar mensaje de texto por compra de vehículo|Media|
-|[CU10](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU10-Enviar-notificaci%C3%B3n-de-programaci%C3%B3n-de-cita)||Medio|
+|[CU10](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU10-Enviar-notificaci%C3%B3n-de-programaci%C3%B3n-de-cita)|Enviar notificación de programación de cita|Medio|
 |[CU11](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU11-Buscar-veh%C3%ADculo-por-filtro)|Buscar vehículo por filtro|Medio|
 
 
