@@ -2,7 +2,7 @@
 | Campo| Información|
 | -----| ---- |
 | Autor | Juan Suarez Y Juan Linares - 12/09/2024 |
-| Nombre | Programar cita para una compra |
+| Nombre | Enviar mensaje de texto por compra de vehículo |
 | Descripción | El sistema enviará automáticamente una notificación al vendedor y al comprador cuando se realice una compra, confirmando en este caso la compra del vehículo, junto con la placa y modelo del vehículo |
 |Datos entrada| Confirmación de la venta |
 | Datos salida| Mensaje de texto con la confirmación y datos del vehículo |
