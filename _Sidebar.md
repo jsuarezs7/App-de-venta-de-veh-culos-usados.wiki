@@ -13,9 +13,9 @@
 ***
 # **DISEÑOS UML DE LA SOLUCION**
 
-* [Diagrama Casos De Uso](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
-* [Diagrama De Clases](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
-* [Diagrama De Componentes](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Dise%C3%B1o-UML-de-la-soluci%C3%B3n)
+* [Diagrama Casos De Uso](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Diagrama-Casos-De-Uso)
+* [Diagrama De Clases](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Diagrama-De-Clases)
+* [Diagrama De Componentes](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/Diagrama-De-Componentes)
 
 
 ***
