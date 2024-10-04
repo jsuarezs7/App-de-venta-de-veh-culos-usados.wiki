@@ -1,8 +1,5 @@
 **Plan de pruebas**
 
-
-A continuación, te propongo tres pruebas distintas para cada caso de uso mencionado. Luego puedes llenarlas en el formato del plan de pruebas.
-
 CU01 - Registrar usuario
 Prueba 1: Registro exitoso con todos los campos obligatorios.
 
@@ -26,6 +23,10 @@ Pasos:
 Ingresar datos válidos con un correo ya registrado.
 Presionar el botón de registro.
 Resultado esperado: Aparece un mensaje de error indicando que el correo ya está en uso.
+
+
+
+
 CU02 - Ingreso a la plataforma
 Prueba 1: Inicio de sesión exitoso.
 
@@ -48,6 +49,9 @@ Pasos:
 Ingresar un correo no registrado.
 Presionar el botón de "Ingresar".
 Resultado esperado: Aparece un mensaje indicando que el usuario no existe.
+
+
+
 CU03 - Cargar información de vehículo
 Prueba 1: Cargar vehículo con información válida.
 
@@ -70,6 +74,9 @@ Pasos:
 Ingresar datos no válidos (ej., precio en letras).
 Intentar cargar el vehículo.
 Resultado esperado: Aparece un mensaje de error por datos incorrectos.
+
+
+
 CU04 - Eliminar vehículo del inventario
 Prueba 1: Eliminar vehículo existente.
 
@@ -92,6 +99,9 @@ Pasos:
 Intentar eliminar un vehículo.
 Presionar el botón de "Eliminar".
 Resultado esperado: Aparece un mensaje de acceso denegado.
+
+
+
 CU05 - Modificar información de vehículo
 Prueba 1: Modificar vehículo exitosamente.
 
@@ -115,6 +125,9 @@ Pasos:
 Editar con valores no válidos (ej., precio negativo).
 Guardar cambios.
 Resultado esperado: Aparece un mensaje de error por datos incorrectos.
+
+
+
 CU06 - Actualizar stock de inventario después de una venta
 Prueba 1: Actualización de stock automática tras una venta.
 
@@ -137,6 +150,8 @@ Pasos:
 Registrar una venta parcial.
 Verificar que el stock se reduzca adecuadamente.
 Resultado esperado: El stock disminuye según la cantidad vendida.
+
+
 CU07 - Programar cita para una compra
 Prueba 1: Programación de cita exitosa.
 
@@ -158,6 +173,9 @@ Precondición: Formulario accesible.
 Pasos:
 Seleccionar una fecha anterior.
 Resultado esperado: Aparece un mensaje de error indicando que la fecha no es válida.
+
+
+
 CU08 - Enviar notificación de programación de cita
 Prueba 1: Notificación enviada exitosamente.
 
@@ -179,6 +197,8 @@ Pasos:
 Programar cita.
 Verificar error de red.
 Resultado esperado: Aparece un mensaje de error indicando que la notificación no pudo enviarse.
+
+
 CU09 - Enviar mensaje de texto por compra de vehículo
 Prueba 1: Mensaje de texto enviado tras la compra.
 
@@ -200,8 +220,12 @@ Pasos:
 Registrar compra.
 Verificar error de saldo.
 Resultado esperado: Aparece un mensaje de error por falta de saldo.
+
+
+
 CU10 - Enviar notificación de programación de cita (duplicado de CU08)
 (Usar las pruebas del CU08)
+
 
 CU11 - Buscar vehículo por filtro
 Prueba 1: Búsqueda exitosa por categoría.
@@ -225,55 +249,3 @@ Pasos:
 Ingresar varios filtros (categoría y precio).
 Ejecutar búsqueda.
 Resultado esperado: Se muestran los vehículos que cumplen con todos los filtros.
-Estas pruebas pueden ser rellenadas en cada escenario de tu plan de pruebas.
-
-
-
-
-
-
-Tú dijiste:
-Dame los diferentes tipos de prueba que hiciste
-ChatGPT Plus
-ChatGPT
-Los diferentes tipos de pruebas que generé para cada caso de uso son los siguientes:
-
-1. Pruebas funcionales:
-Verifican que el sistema funcione según los requisitos.
-Ejemplos:
-CU01 Prueba 1: Registro exitoso con todos los campos obligatorios.
-CU03 Prueba 1: Cargar vehículo con información válida.
-CU06 Prueba 1: Actualización de stock automática tras una venta.
-2. Pruebas de validación de datos:
-Verifican que los datos ingresados cumplan con los requisitos establecidos (campos obligatorios, formatos válidos).
-Ejemplos:
-CU01 Prueba 2: Registro fallido por contraseña débil.
-CU03 Prueba 3: Cargar vehículo con datos incorrectos.
-CU05 Prueba 3: Modificar con datos incorrectos.
-3. Pruebas de seguridad:
-Verifican la correcta gestión de accesos y permisos del usuario.
-Ejemplos:
-CU07 Prueba 2: Intento de programar cita sin autenticación.
-CU04 Prueba 3: Intento de eliminar vehículo sin permisos.
-4. Pruebas de error o manejo de excepciones:
-Evalúan el comportamiento del sistema ante situaciones no esperadas o errores.
-Ejemplos:
-CU02 Prueba 2: Intento fallido con contraseña incorrecta.
-CU09 Prueba 3: Envío fallido por falta de saldo en la cuenta de SMS.
-5. Pruebas de integración:
-Verifican que los componentes del sistema funcionen correctamente juntos (ej. actualización de stock tras una venta).
-Ejemplos:
-CU06 Prueba 1: Actualización de stock automática tras una venta.
-CU09 Prueba 1: Mensaje de texto enviado tras la compra.
-6. Pruebas de validación de restricciones del negocio:
-Verifican que las reglas de negocio sean respetadas (ej. no permitir acciones sin stock).
-Ejemplos:
-CU06 Prueba 2: Intento de venta con stock insuficiente.
-CU07 Prueba 3: Programar cita en una fecha pasada.
-Estos tipos de pruebas ayudan a cubrir diversos aspectos del comportamiento del sistema, asegurando que funcione correctamente y maneje errores adecuadamente.
-
-
-
-
-
-
