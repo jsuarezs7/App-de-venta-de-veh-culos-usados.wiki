@@ -1,7 +1,8 @@
 |Código|Nombre|Prioridad|
 |---|----|---|
 |[CU01](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU01-Registrar-usuario)|Registrar usuario| Alta |
-|[CU02](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU02-Ingreso-a-la-plataforma)|Ingreso a la plataforma| Alta|
+|[CU02](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU02-Ingreso-a-la-plataforma)|Consultar Guía para Tomar Fotos|Bajo|
+|[CU03](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU03-Consultar-Gu%C3%ADa-para-Tomar-Fotos)|Ingreso a la plataforma| Alta|
 |[CU04](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU04-Cargar-Informaci%C3%B3n-de-Veh%C3%ADculo)|Cargar Información de Vehículo|Alta|
 |[CU05](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU05-Eliminar-Veh%C3%ADculo-del-Inventario)|Eliminar Vehículo del Inventario|Alta|
 |[CU06](https://github.com/jsuarezs7/App-de-venta-de-veh-culos-usados/wiki/CU06-Modificar-Informaci%C3%B3n-de-Veh%C3%ADculo)|Modificar Información de Vehículo|Media|
