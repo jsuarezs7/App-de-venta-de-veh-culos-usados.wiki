@@ -6,4 +6,4 @@ El plan de pruebas abarca casos de uso clave, tales como el registro de usuarios
 
 A través de este proceso, se espera identificar posibles defectos, garantizar la calidad del software, y proporcionar una base sólida para la aceptación del producto final.
 
-[Plan de pruebas](https://dl.dropbox.com/scl/fi/rhaknus5q66d4pfka6oot/PLAN-DE-PRUEBAS.pdf?rlkey=iguzl7x05glik8w9szry3trdl&st=npv9huf7&dl=0)
+[Plan de pruebas](https://dl.dropbox.com/scl/fi/wc2n9qsokupa8lv3ba63h/PLAN-DE-PRUEBAS-1.pdf?rlkey=i77ncnchu625qnfal350f70co&st=ufulo2fd&dl=0)
