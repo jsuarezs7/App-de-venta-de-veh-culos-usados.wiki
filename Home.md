@@ -19,8 +19,8 @@
             <td>Desarrollador</td>
         </tr>
         <tr>
-            <td>Eduin Miguel Espinosa Avila</td>
-            <td>eespinosaa@ucentral.edu.co</td>
+            <td>Juan David Linares Cañon</td>
+            <td>jlinarec3@ucentral.edu.co</td>
             <td>Desarrollador</td>
         </tr>
         <tr>
